@@ -1,7 +1,7 @@
 # Muster Task Manager
 
-[![build](https://github.com/smyrna-pergamum/muster-task-manager/actions/workflows/build.yml/badge.svg)](https://github.com/smyrna-pergamum/muster-task-manager/actions/workflows/build.yml)
-[![release](https://img.shields.io/github/v/release/smyrna-pergamum/muster-task-manager)](https://github.com/smyrna-pergamum/muster-task-manager/releases)
+[![build](https://github.com/DavidSAkbulut/muster-task-manager/actions/workflows/build.yml/badge.svg)](https://github.com/DavidSAkbulut/muster-task-manager/actions/workflows/build.yml)
+[![release](https://img.shields.io/github/v/release/DavidSAkbulut/muster-task-manager)](https://github.com/DavidSAkbulut/muster-task-manager/releases)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **Muster Task Manager** is a cross-platform process and resource manager for **Windows, Linux and macOS**.
@@ -36,7 +36,7 @@ shortcuts (`Alt 1…5` views, `F5` refresh, `Ctrl Shift L` theme).
 
 ## Install
 
-Download the installer for your system from the [Releases](https://github.com/smyrna-pergamum/muster-task-manager/releases) page:
+Download the installer for your system from the [Releases](https://github.com/DavidSAkbulut/muster-task-manager/releases) page:
 
 | Platform | Package |
 | --- | --- |

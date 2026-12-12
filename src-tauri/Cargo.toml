@@ -5,7 +5,7 @@ description = "Muster Task Manager - processes and resources for Windows, Linux 
 authors = ["smyrna-pergamum"]
 edition = "2021"
 license = "MIT"
-repository = "https://github.com/smyrna-pergamum/muster-task-manager"
+repository = "https://github.com/DavidSAkbulut/muster-task-manager"
 
 [[bin]]
 name = "muster-task-manager"

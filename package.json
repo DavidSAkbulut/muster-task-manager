@@ -5,7 +5,7 @@
   "description": "Muster Task Manager - processes and resources for Windows, Linux and macOS",
   "type": "module",
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/smyrna-pergamum/muster-task-manager.git" },
+  "repository": { "type": "git", "url": "https://github.com/DavidSAkbulut/muster-task-manager.git" },
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
